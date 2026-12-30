@@ -1,0 +1,23 @@
+{
+	"name": "AzureSqlDatabase_LS",
+	"properties": {
+		"annotations": [],
+		"type": "AzureSqlDatabase",
+		"typeProperties": {
+			"server": "demopractice-server.database.windows.net",
+			"database": "AzureSQL-demo",
+			"encrypt": "mandatory",
+			"trustServerCertificate": false,
+			"authenticationType": "SQL",
+			"userName": "Demopractice",
+			"password": {
+				"type": "AzureKeyVaultSecret",
+				"store": {
+					"referenceName": "keyvault_LS",
+					"type": "LinkedServiceReference"
+				},
+				"secretName": "Metadata-DB-password"
+			}
+		}
+	}
+}
