@@ -1,0 +1,39 @@
+{
+	"$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"value": "ADF-Demopractice09"
+		},
+		"ADLS_properties_typeProperties_url": {
+			"value": "https://demopracticeseries1.dfs.core.windows.net/"
+		},
+		"AzureSqlDatabase_LS_properties_typeProperties_server": {
+			"value": "demopractice-server.database.windows.net"
+		},
+		"AzureSqlDatabase_LS_properties_typeProperties_database": {
+			"value": "AzureSQL-demo"
+		},
+		"AzureSqlDatabase_LS_properties_typeProperties_userName": {
+			"value": "Demopractice"
+		},
+		"PostgreSql_LS_properties_typeProperties_server": {
+			"value": "ep-lingering-moon-bsoy20rj-pooler.c-7.ap-southeast-1.aws.neon.tech"
+		},
+		"PostgreSql_LS_properties_typeProperties_database": {
+			"value": "neondb"
+		},
+		"PostgreSql_LS_properties_typeProperties_username": {
+			"value": "neondb_owner"
+		},
+		"keyvault_LS_properties_typeProperties_baseUrl": {
+			"value": "https://demopractice-keyvault.vault.azure.net/"
+		},
+		"containerUri": {
+			"value": ""
+		},
+		"containerSasToken": {
+			"value": ""
+		}
+	}
+}
